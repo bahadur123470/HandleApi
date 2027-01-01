@@ -2,6 +2,8 @@
 
 React and Express demo showing API handling, loading states, and search filtering.
 
+**Live Demo:** [https://bytesbybrave-handleapi.vercel.app](https://bytesbybrave-handleapi.vercel.app)
+
 ## Overview
 
 Full-stack practice app demonstrating frontend API integration against a local Express `/api/products` endpoint with simulated delay.
